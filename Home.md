@@ -12,7 +12,7 @@ _It's simple, yet handles complex requirements; all without writing a line of co
 
 1. [[Scaffolding (UI Generator)]]
 2. [[Rules Engine]]
-3. [[Rul[es Catalog]]
+3. [[Rules Catalog]]
 4. [[Sanctions/Suspensions]]
 5. [[Extensions/Waivers]]
 6. [[Audit Mode]]
