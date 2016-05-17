@@ -10,7 +10,7 @@ Can be used to track:
 
 _It's simple, yet handles complex requirements; all without writing a line of code._
 
-[[https://gist.github.com/bpeterso2000/6fb5825410815a07d2f1d9a234057526|Sample configuration]]
+[[Sample configuration|https://gist.github.com/bpeterso2000/6fb5825410815a07d2f1d9a234057526]]
 
 1. [[Scaffolding (UI Generator)]]
 2. [[Rules Engine]]
