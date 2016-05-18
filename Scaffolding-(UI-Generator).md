@@ -64,6 +64,29 @@ A list of Intsructions
 Type: String
 
 * **Checkbox**: Overrides default columns -- Replaces Date field with a checkbox, replaces Description with the Label, and removes the Expiration column.
-* **Grid**: Allows more than one row to be added (uses default columns).
-* **Date**: Overrides default columns -- Replaces Date field with Label and removes the Expiration column
-* **NoExpiration**:  
+* **Grid**: Default columns, except allows more than one row to be added.
+* **NoExpiration**:  Default columns, except for Expiration.
+
+#### NoComments
+Type: Boolean  
+Removes the comments column
+
+#### Select
+Type: [[Number, String], ...]  
+Converts the description column to a drop-down.  Number represents the number of points associated with the selection.
+
+#### Maximum
+Type: Number or Boolean  
+* Number: Will cap off the points at the maximum
+* Boolean: Will take the points from the row with the largest number of points.
+
+#### MaxPerYear
+Type: Number  
+The points will be groups by year and each year will be capped off at the Number.
+
+#### Age
+Type: String  
+Can be set to "days", "months" or "years".  Calculates the difference between the current date and the input date and returns the number in the units specified.
+
+
+
