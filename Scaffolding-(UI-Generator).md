@@ -92,4 +92,7 @@ Can be set to "days", "months" or "years".  Calculates the difference between th
 Type: Number  
 Multiplies the points by the specified Number
 
+#### Expires
+Type: Number
+Number of years until points expires
 
