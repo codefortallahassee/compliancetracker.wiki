@@ -2,6 +2,8 @@
 Type: Object  
 The UI generator configuration is written in pure JSON.
 
+EXAMPLE: https://gist.github.com/bpeterso2000/ffa60e6344ec8e5a7caa8772a6d7b197
+
 ## Global Settings
 Name: *
 Type: Object  
