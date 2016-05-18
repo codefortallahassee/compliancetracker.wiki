@@ -14,6 +14,18 @@ Application title.
 Type: String  
 The default is "points", rename it whatever units you need to track, such has credits or hours.
 
+### Fractional-Units
+Type: Number  
+What fractional part of units to round to.  For example the rules might require recording hours rounded to the nearest 1/6 of an hour.  In the case fractional-units would equal 6. To record days to the nearest 1/4 day, set fractional-units=4 
+
+### NumFmt"
+Type: String  
+Display points in the specified format, for example, "%0.2d".  Uses Python formatting syntax.
+    
+### DateFmt
+Type: String  
+Parse and display date using the specified format, for example, "%m/%d/%Y".  Uses Python formatting syntax.
+
 ### Description
 Type: String  
 Application description.
@@ -95,4 +107,3 @@ Multiplies the points by the specified Number
 #### Expires
 Type: Number  
 Number of years until points expires
-
