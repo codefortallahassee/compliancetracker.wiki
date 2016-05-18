@@ -93,6 +93,6 @@ Type: Number
 Multiplies the points by the specified Number
 
 #### Expires
-Type: Number
+Type: Number  
 Number of years until points expires
 
