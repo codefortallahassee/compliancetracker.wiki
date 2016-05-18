@@ -33,6 +33,8 @@ Evaluates whether the input specified by the String is >= Number
 #### [String, Number, String]
 Evaluates whether the input specified by the 1st String against the Number using the operator specified by the 2nd String.  Operator can be "==", "!=", ">=", "<=", "<" or ">".
 
+_Note: The 1st String in all three of the above Rule Assertions are regular expressions._
+
 ### Logical Processing
 
 #### oneOf
