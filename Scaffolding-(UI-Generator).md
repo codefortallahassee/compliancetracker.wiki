@@ -88,5 +88,8 @@ The points will be groups by year and each year will be capped off at the Number
 Type: String  
 Can be set to "days", "months" or "years".  Calculates the difference between the current date and the input date and returns the number in the units specified.
 
+#### Multiplier
+Type: Number  
+Multiplies the points by the specified Number
 
 
