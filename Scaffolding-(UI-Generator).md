@@ -1,6 +1,19 @@
 # Scaffolding (UI Generator)
 Switching to YAML: https://gist.github.com/bpeterso2000/11e857f141b4d5792af6ee591b6eac8b
 
+Root-level keys:
+* [[title]] - form title/header
+* [[units]] - substitute "points" with this string (i.e. "credits", "hours", etc.)
+* [[fractional-units]] - divide units by this number and round (i.e. units="hours", fractional-units=4 means round off to the nearest quarter of an hour) 
+* [[rules]] - a string or list of strings used to describe where to find the rules that drive the requirements defined herein
+* [[instuctions]] - user instructions for a form control (i.e. include the name of the course provider in the description)
+* [[calculate]] - use the specified function on the entries (i.e. "age", "maximum", etc.)
+* [[expires]] - date the points for this item are no longer counted
+* [[maximum]] - cap off the total at this amount
+* [[multiplier]] - multiple the item's points by this amount
+* [[select]] - tuple or tuple of tuples (value, description), a list of drop-down options
+* [[requirements]] - list of menu items, form controls and settings
+
 Type: Object  
 The UI generator configuration is written in pure JSON.
 
