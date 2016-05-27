@@ -14,6 +14,9 @@ Root-level keys:
 * [[select]] - tuple or tuple of tuples (value, description), a list of drop-down options
 * [[requirements]] - list of menu items, form controls and settings
 
+If key is set to an object then the key is a regular expression that is search against the root-level keys in [[requirements]], otherwise the setting is applied against all keys.
+
+
 Type: Object  
 The UI generator configuration is written in pure JSON.
 
