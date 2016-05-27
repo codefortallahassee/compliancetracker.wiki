@@ -1,4 +1,6 @@
 # Scaffolding (UI Generator)
+Switching to YAML: https://gist.github.com/bpeterso2000/11e857f141b4d5792af6ee591b6eac8b
+
 Type: Object  
 The UI generator configuration is written in pure JSON.
 
